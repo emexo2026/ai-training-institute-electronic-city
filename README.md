@@ -12,8 +12,9 @@ At **eMexo Technologies**, our **AI Course in Electronic City Bangalore** gives 
 Located at our **AI Training Institute in Electronic City Bangalore** / **AI Training Center in Electronic City** / **AI Training Center in Electronic City Bangalore** — close to IT parks for fast networking.
 
 Ready to join?  
-[Enroll Now](https://www.emexotechnologies.com/courses/ai-training-in-electronic-city-bangalore/)
+[AI Training Center in Electronic City](https://www.emexotechnologies.com/courses/ai-training-in-electronic-city-bangalore/)
 
 **Address:** #219, First Floor, Nagalaya, 3rd Cross Road, Neeladri Nagar, Electronics City Phase 1, Electronic City, Bengaluru, Karnataka 560100  
 **Phone:** +91-9513216462  
 **Email:** info@emexotechnologies.com
+To Learn more [Click Here ...!](https://github.com/emexo2026/ai-training-institute-electronic-city.wiki.git)
